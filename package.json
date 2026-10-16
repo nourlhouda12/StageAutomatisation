@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^16.5.1"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/E2E/Step_Definitions/**/*.{js,ts}"
+    ]
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "sharp": "^0.35.6"
+  }
+}

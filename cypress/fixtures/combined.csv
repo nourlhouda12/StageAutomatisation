@@ -1,0 +1,571 @@
+Sorted By Name
+Breed,MaxWeight(kg)
+"Affenpinscher",6
+"Afghan Hound",27
+"Airedale Terrier",23
+"Akita",60
+"Alaskan Klee Kai",10
+"Alaskan Malamute",39
+"American Bulldog",50
+"American English Coonhound",29
+"American Eskimo Dog",20
+"American Foxhound",32
+"American Hairless Terrier",7
+"American Leopard Hound",34
+"American Staffordshire Terrier",40
+"American Water Spaniel",20
+"Anatolian Shepherd Dog",70
+"Appenzeller Sennenhund",32
+"Australian Cattle Dog",23
+"Australian Kelpie",20
+"Australian Shepherd",30
+"Australian Stumpy Tail Cattle Dog",20
+"Australian Terrier",7
+"Azawakh",25
+"Barbado da Terceira",30
+"Barbet",27
+"Basenji",11
+"Basset Fauve de Bretagne",19
+"Basset Hound",29
+"Bavarian Mountain Scent Hound",30
+"Beagle",14
+"Bearded Collie",25
+"Beauceron",39
+"Bedlington Terrier",9
+"Belgian Laekenois",29
+"Belgian Malinois",36
+"Belgian Sheepdog",34
+"Belgian Tervuren",34
+"Bergamasco Sheepdog",38
+"Berger Picard",32
+"Bernese Mountain Dog",52
+"Bichon Frise",8
+"Biewer Terrier",4
+"Black and Tan Coonhound",34
+"Black Russian Terrier",60
+"Bloodhound",50
+"Bluetick Coonhound",36
+"Boerboel",91
+"Bohemian Shepherd",25
+"Bolognese",4
+"Border Collie",25
+"Border Terrier",7
+"Borzoi",48
+"Boston Terrier",11
+"Bouvier des Flandres",40
+"Boxer",32
+"Boykin Spaniel",18
+"Bracco Italiano",41
+"Braque du Bourbonnais",25
+"Braque Francais Pyrenean",25
+"Briard",40
+"Brittany",18
+"Broholmer",70
+"Brussels Griffon",5
+"Bull Terrier",29
+"Bulldog",23
+"Bullmastiff",59
+"Cairn Terrier",7
+"Canaan Dog",25
+"Cane Corso",50
+"Cardigan Welsh Corgi",17
+"Carolina Dog",23
+"Catahoula Leopard Dog",43
+"Caucasian Shepherd Dog",100
+"Cavalier King Charles Spaniel",8
+"Central Asian Shepherd Dog",90
+"Cesky Terrier",10
+"Chesapeake Bay Retriever",36
+"Chihuahua",3
+"Chinese Crested",5
+"Chinese Shar-Pei",27
+"Chinook",43
+"Chow Chow",32
+"Cirneco dell'Etna",13
+"Clumber Spaniel",39
+"Cocker Spaniel",15
+"Collie",34
+"Coton de Tulear",7
+"Croatian Sheepdog",20
+"Curly-Coated Retriever",41
+"Czechoslovakian Vlcak",40
+"Dachshund",15
+"Dalmatian",32
+"Dandie Dinmont Terrier",11
+"Danish-Swedish Farmdog",9
+"Deutscher Wachtelhund",30
+"Doberman Pinscher",45
+"Dogo Argentino",45
+"Dogue de Bordeaux",70
+"Drentsche Patrijshond",35
+"Drever",16
+"Dutch Shepherd",32
+"English Cocker Spaniel",15
+"English Foxhound",34
+"English Setter",36
+"English Springer Spaniel",25
+"English Toy Spaniel",6
+"Entlebucher Mountain Dog",29
+"Estrela Mountain Dog",60
+"Eurasier",32
+"Field Spaniel",25
+"Finnish Lapphund",24
+"Finnish Spitz",15
+"Flat-Coated Retriever",36
+"French Bulldog",14
+"French Spaniel",25
+"German Longhaired Pointer",32
+"German Pinscher",20
+"German Shepherd Dog",40
+"German Shorthaired Pointer",32
+"German Spitz",12
+"German Wirehaired Pointer",32
+"Giant Schnauzer",39
+"Glen of Imaal Terrier",16
+"Golden Retriever",34
+"Gordon Setter",36
+"Grand Basset Griffon Vendéen",25
+"Great Dane",79
+"Great Pyrenees",73
+"Greater Swiss Mountain Dog",64
+"Greyhound",32
+"Hamiltonstovare",27
+"Hanoverian Scenthound",40
+"Harrier",25
+"Havanese",6
+"Hokkaido",30
+"Hovawart",40
+"Ibizan Hound",25
+"Icelandic Sheepdog",18
+"Irish Red and White Setter",32
+"Irish Setter",34
+"Irish Terrier",12
+"Irish Water Spaniel",32
+"Irish Wolfhound",82
+"Italian Greyhound",5
+"Jagdterrier",10
+"Japanese Akitainu",34
+"Japanese Chin",4
+"Japanese Spitz",7
+"Japanese Terrier",4
+"Jindo",23
+"Kai Ken",25
+"Karelian Bear Dog",28
+"Keeshond",20
+"Kerry Blue Terrier",18
+"Kishu Ken",27
+"Komondor",61
+"Kromfohrlander",16
+"Kuvasz",52
+"Labrador Retriever",36
+"Lagotto Romagnolo",16
+"Lakeland Terrier",9
+"Lancashire Heeler",11
+"Lapponian Herder",20
+"Leonberger",77
+"Lhasa Apso",8
+"Löwchen",7
+"Maltese",3
+"Manchester Terrier (Standard)",10
+"Manchester Terrier (Toy)",5
+"Mastiff",113
+"Miniature American Shepherd",18
+"Miniature Bull Terrier",14
+"Miniature Pinscher",6
+"Miniature Schnauzer",9
+"Mountain Cur",27
+"Mudi",15
+"Neapolitan Mastiff",70
+"Nederlandse Kooikerhondje",15
+"Newfoundland",68
+"Norfolk Terrier",6
+"Norrbottenspets",15
+"Norwegian Buhund",18
+"Norwegian Elkhound",25
+"Norwegian Lundehund",8
+"Norwich Terrier",6
+"Nova Scotia Duck Tolling Retriever",23
+"Old English Sheepdog",41
+"Otterhound",52
+"Papillon",5
+"Parson Russell Terrier",8
+"Pekingese",6
+"Pembroke Welsh Corgi",12
+"Perro de Presa Canario",57
+"Peruvian Inca Orchid",12
+"Petit Basset Griffon Vendéen",16
+"Pharaoh Hound",25
+"Plott",27
+"Pointer",34
+"Polish Lowland Sheepdog",23
+"Pomeranian",3
+"Poodle (Miniature)",7
+"Poodle (Standard)",30
+"Poodle (Toy)",4
+"Porcelaine",28
+"Portuguese Podengo",6
+"Portuguese Podengo Pequeno",6
+"Portuguese Pointer",27
+"Portuguese Sheepdog",27
+"Portuguese Water Dog",27
+"Pudelpointer",30
+"Pug",8
+"Puli",16
+"Pumi",15
+"Pyrenean Mastiff",100
+"Pyrenean Shepherd",15
+"Rafeiro do Alentejo",60
+"Rat Terrier",11
+"Redbone Coonhound",32
+"Rhodesian Ridgeback",39
+"Romanian Carpathian Shepherd",50
+"Romanian Mioritic Shepherd Dog",64
+"Rottweiler",60
+"Russell Terrier",7
+"Russian Toy",3
+"Russian Tsvetnaya Bolonka",5
+"Saint Bernard",82
+"Saluki",30
+"Samoyed",30
+"Schapendoes",20
+"Schipperke",7
+"Scottish Deerhound",50
+"Scottish Terrier",10
+"Sealyham Terrier",11
+"Segugio Italiano",28
+"Shetland Sheepdog",11
+"Shiba Inu",11
+"Shih Tzu",7
+"Shikoku",25
+"Siberian Husky",27
+"Silky Terrier",5
+"Skye Terrier",20
+"Sloughi",30
+"Slovakian Wirehaired Pointer",30
+"Slovensky Cuvac",44
+"Slovensky Kopov",20
+"Small Munsterlander",25
+"Smooth Fox Terrier",9
+"Soft Coated Wheaten Terrier",18
+"Spanish Mastiff",110
+"Spanish Water Dog",22
+"Spinone Italiano",37
+"Stabyhoun",27
+"Staffordshire Bull Terrier",17
+"Standard Schnauzer",23
+"Sussex Spaniel",20
+"Swedish Lapphund",20
+"Swedish Vallhund",16
+"Taiwan Dog",18
+"Teddy Roosevelt Terrier",11
+"Thai Ridgeback",34
+"Tibetan Mastiff",68
+"Tibetan Spaniel",7
+"Tibetan Terrier",14
+"Tornjak",50
+"Tosa",90
+"Toy Fox Terrier",3
+"Transylvanian Hound",35
+"Treeing Tennessee Brindle",23
+"Treeing Walker Coonhound",30
+"Vizsla",27
+"Volpino Italiano",6
+"Weimaraner",40
+"Welsh Springer Spaniel",25
+"Welsh Terrier",10
+"West Highland White Terrier",10
+"Wetterhoun",35
+"Whippet",18
+"Wire Fox Terrier",9
+"Wirehaired Pointing Griffon",32
+"Wirehaired Vizsla",30
+"Working Kelpie",20
+"Xoloitzcuintli",25
+"Yakutian Laika",25
+"Yorkshire Terrier",3
+
+Sorted By Max Weight
+Breed,MaxWeight(kg)
+"Mastiff",113
+"Spanish Mastiff",110
+"Caucasian Shepherd Dog",100
+"Pyrenean Mastiff",100
+"Boerboel",91
+"Central Asian Shepherd Dog",90
+"Tosa",90
+"Irish Wolfhound",82
+"Saint Bernard",82
+"Great Dane",79
+"Leonberger",77
+"Great Pyrenees",73
+"Anatolian Shepherd Dog",70
+"Broholmer",70
+"Dogue de Bordeaux",70
+"Neapolitan Mastiff",70
+"Newfoundland",68
+"Tibetan Mastiff",68
+"Greater Swiss Mountain Dog",64
+"Romanian Mioritic Shepherd Dog",64
+"Komondor",61
+"Akita",60
+"Black Russian Terrier",60
+"Estrela Mountain Dog",60
+"Rafeiro do Alentejo",60
+"Rottweiler",60
+"Bullmastiff",59
+"Perro de Presa Canario",57
+"Bernese Mountain Dog",52
+"Kuvasz",52
+"Otterhound",52
+"American Bulldog",50
+"Bloodhound",50
+"Cane Corso",50
+"Romanian Carpathian Shepherd",50
+"Scottish Deerhound",50
+"Tornjak",50
+"Borzoi",48
+"Doberman Pinscher",45
+"Dogo Argentino",45
+"Slovensky Cuvac",44
+"Catahoula Leopard Dog",43
+"Chinook",43
+"Bracco Italiano",41
+"Curly-Coated Retriever",41
+"Old English Sheepdog",41
+"American Staffordshire Terrier",40
+"Bouvier des Flandres",40
+"Briard",40
+"Czechoslovakian Vlcak",40
+"German Shepherd Dog",40
+"Hanoverian Scenthound",40
+"Hovawart",40
+"Weimaraner",40
+"Alaskan Malamute",39
+"Beauceron",39
+"Clumber Spaniel",39
+"Giant Schnauzer",39
+"Rhodesian Ridgeback",39
+"Bergamasco Sheepdog",38
+"Spinone Italiano",37
+"Belgian Malinois",36
+"Bluetick Coonhound",36
+"Chesapeake Bay Retriever",36
+"English Setter",36
+"Flat-Coated Retriever",36
+"Gordon Setter",36
+"Labrador Retriever",36
+"Drentsche Patrijshond",35
+"Transylvanian Hound",35
+"Wetterhoun",35
+"American Leopard Hound",34
+"Belgian Sheepdog",34
+"Belgian Tervuren",34
+"Black and Tan Coonhound",34
+"Collie",34
+"English Foxhound",34
+"Golden Retriever",34
+"Irish Setter",34
+"Japanese Akitainu",34
+"Pointer",34
+"Thai Ridgeback",34
+"American Foxhound",32
+"Appenzeller Sennenhund",32
+"Berger Picard",32
+"Boxer",32
+"Chow Chow",32
+"Dalmatian",32
+"Dutch Shepherd",32
+"Eurasier",32
+"German Longhaired Pointer",32
+"German Shorthaired Pointer",32
+"German Wirehaired Pointer",32
+"Greyhound",32
+"Irish Red and White Setter",32
+"Irish Water Spaniel",32
+"Redbone Coonhound",32
+"Wirehaired Pointing Griffon",32
+"Australian Shepherd",30
+"Barbado da Terceira",30
+"Bavarian Mountain Scent Hound",30
+"Deutscher Wachtelhund",30
+"Hokkaido",30
+"Poodle (Standard)",30
+"Pudelpointer",30
+"Saluki",30
+"Samoyed",30
+"Sloughi",30
+"Slovakian Wirehaired Pointer",30
+"Treeing Walker Coonhound",30
+"Wirehaired Vizsla",30
+"American English Coonhound",29
+"Basset Hound",29
+"Belgian Laekenois",29
+"Bull Terrier",29
+"Entlebucher Mountain Dog",29
+"Karelian Bear Dog",28
+"Porcelaine",28
+"Segugio Italiano",28
+"Afghan Hound",27
+"Barbet",27
+"Chinese Shar-Pei",27
+"Hamiltonstovare",27
+"Kishu Ken",27
+"Mountain Cur",27
+"Plott",27
+"Portuguese Pointer",27
+"Portuguese Sheepdog",27
+"Portuguese Water Dog",27
+"Siberian Husky",27
+"Stabyhoun",27
+"Vizsla",27
+"Azawakh",25
+"Bearded Collie",25
+"Bohemian Shepherd",25
+"Border Collie",25
+"Braque du Bourbonnais",25
+"Braque Francais Pyrenean",25
+"Canaan Dog",25
+"English Springer Spaniel",25
+"Field Spaniel",25
+"French Spaniel",25
+"Grand Basset Griffon Vendéen",25
+"Harrier",25
+"Ibizan Hound",25
+"Kai Ken",25
+"Norwegian Elkhound",25
+"Pharaoh Hound",25
+"Shikoku",25
+"Small Munsterlander",25
+"Welsh Springer Spaniel",25
+"Xoloitzcuintli",25
+"Yakutian Laika",25
+"Finnish Lapphund",24
+"Airedale Terrier",23
+"Australian Cattle Dog",23
+"Bulldog",23
+"Carolina Dog",23
+"Jindo",23
+"Nova Scotia Duck Tolling Retriever",23
+"Polish Lowland Sheepdog",23
+"Standard Schnauzer",23
+"Treeing Tennessee Brindle",23
+"Spanish Water Dog",22
+"American Eskimo Dog",20
+"American Water Spaniel",20
+"Australian Kelpie",20
+"Australian Stumpy Tail Cattle Dog",20
+"Croatian Sheepdog",20
+"German Pinscher",20
+"Keeshond",20
+"Lapponian Herder",20
+"Schapendoes",20
+"Skye Terrier",20
+"Slovensky Kopov",20
+"Sussex Spaniel",20
+"Swedish Lapphund",20
+"Working Kelpie",20
+"Basset Fauve de Bretagne",19
+"Boykin Spaniel",18
+"Brittany",18
+"Icelandic Sheepdog",18
+"Kerry Blue Terrier",18
+"Miniature American Shepherd",18
+"Norwegian Buhund",18
+"Soft Coated Wheaten Terrier",18
+"Taiwan Dog",18
+"Whippet",18
+"Cardigan Welsh Corgi",17
+"Staffordshire Bull Terrier",17
+"Drever",16
+"Glen of Imaal Terrier",16
+"Kromfohrlander",16
+"Lagotto Romagnolo",16
+"Petit Basset Griffon Vendéen",16
+"Puli",16
+"Swedish Vallhund",16
+"Cocker Spaniel",15
+"Dachshund",15
+"English Cocker Spaniel",15
+"Finnish Spitz",15
+"Mudi",15
+"Nederlandse Kooikerhondje",15
+"Norrbottenspets",15
+"Pumi",15
+"Pyrenean Shepherd",15
+"Beagle",14
+"French Bulldog",14
+"Miniature Bull Terrier",14
+"Tibetan Terrier",14
+"Cirneco dell'Etna",13
+"German Spitz",12
+"Irish Terrier",12
+"Pembroke Welsh Corgi",12
+"Peruvian Inca Orchid",12
+"Basenji",11
+"Boston Terrier",11
+"Dandie Dinmont Terrier",11
+"Lancashire Heeler",11
+"Rat Terrier",11
+"Sealyham Terrier",11
+"Shetland Sheepdog",11
+"Shiba Inu",11
+"Teddy Roosevelt Terrier",11
+"Alaskan Klee Kai",10
+"Cesky Terrier",10
+"Jagdterrier",10
+"Manchester Terrier (Standard)",10
+"Scottish Terrier",10
+"Welsh Terrier",10
+"West Highland White Terrier",10
+"Bedlington Terrier",9
+"Danish-Swedish Farmdog",9
+"Lakeland Terrier",9
+"Miniature Schnauzer",9
+"Smooth Fox Terrier",9
+"Wire Fox Terrier",9
+"Bichon Frise",8
+"Cavalier King Charles Spaniel",8
+"Lhasa Apso",8
+"Norwegian Lundehund",8
+"Parson Russell Terrier",8
+"Pug",8
+"American Hairless Terrier",7
+"Australian Terrier",7
+"Border Terrier",7
+"Cairn Terrier",7
+"Coton de Tulear",7
+"Japanese Spitz",7
+"Löwchen",7
+"Poodle (Miniature)",7
+"Russell Terrier",7
+"Schipperke",7
+"Shih Tzu",7
+"Tibetan Spaniel",7
+"Affenpinscher",6
+"English Toy Spaniel",6
+"Havanese",6
+"Miniature Pinscher",6
+"Norfolk Terrier",6
+"Norwich Terrier",6
+"Pekingese",6
+"Portuguese Podengo",6
+"Portuguese Podengo Pequeno",6
+"Volpino Italiano",6
+"Brussels Griffon",5
+"Chinese Crested",5
+"Italian Greyhound",5
+"Manchester Terrier (Toy)",5
+"Papillon",5
+"Russian Tsvetnaya Bolonka",5
+"Silky Terrier",5
+"Biewer Terrier",4
+"Bolognese",4
+"Japanese Chin",4
+"Japanese Terrier",4
+"Poodle (Toy)",4
+"Chihuahua",3
+"Maltese",3
+"Pomeranian",3
+"Russian Toy",3
+"Toy Fox Terrier",3
+"Yorkshire Terrier",3

@@ -24,7 +24,6 @@ module.exports = defineConfig({
   e2e: {
     specPattern: "cypress/E2E/features/*.feature",
     supportFile: false,
-    baseUrl: process.env.CYPRESS_BASE_URL || "https://demowebshop.tricentis.com",
     screenshotOnRunFailure: true,
     video: false,
     supportFile: 'cypress/support/e2e.js',

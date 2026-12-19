@@ -32,6 +32,7 @@ pipeline {
             steps {
                 echo 'Installing Project Dependencies'
                 bat 'npm install'
+                bat 'npm install --save-dev mochawesome'
             }
         }
         stage ('Create Reports Directories') {
@@ -46,7 +47,8 @@ pipeline {
         stage('Run Cypress Tests') {
             steps {
                 echo 'Running Cypress tests in headless mode'
-                bat 'npx cypress run --headless --browser chrome'
+               // bat 'npx cypress run --headless --browser chrome'
+                  bat 'npx cypress run --headless --browser chrome --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=true,html=true,json=true"'
             }
         }
     }

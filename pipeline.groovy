@@ -37,8 +37,8 @@ pipeline {
         stage ('Create Reports Directories') {
             steps {
                 bat '''
-                if not exist "cypress\\reports\\.json" mkdir "cypress\\reports\\.json"
-                if not exist "cypress\\reports\\html_reports" mkdir "cypress\\reports\\html_reports"
+                if not exist "cypress/reports/json" mkdir "cypress/reports/json"
+                if not exist "cypress/reports/html_reports" mkdir "cypress/reports/html_reports"
                 '''
             }
         }

@@ -19,7 +19,7 @@ const path = require("path");
 module.exports = defineConfig({
 
   // Mochawesome Reports
-  reporter: "mochawesome",
+  reporter: "mochawesome-reporter",
 
   reporterOptions: {
     reportDir: "cypress/reports",

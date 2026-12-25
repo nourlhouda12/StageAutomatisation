@@ -1,42 +1,48 @@
-
 pipeline {
     agent any
 
-    environment {
-        NODE_HOME = 'C:\\Program Files\\nodejs'
-        PATH = "${env.PATH};${NODE_HOME}"
+    tools {
+        nodejs 'NodeJS'
     }
 
     stages {
-        stage('Checkout') {
+
+        stage('Verify Environment') {
             steps {
+                echo 'Verifying Environment'
+                bat 'node -v'
+                bat 'npm -v'
+                bat 'git --version'
+            }
+        }
+
+        stage('Checkout Code') {
+            steps {
+                echo 'Checking out my Cypress project'
                 git branch: 'main',
                     credentialsId: 'testauto',
                     url: 'https://github.com/nourlhouda12/StageAutomatisation.git'
             }
         }
 
-        stage('Install') {
+        stage('Install Dependencies') {
             steps {
-                bat 'npm install'
+                echo 'Installing Dependencies'
+                bat 'npm ci'
             }
         }
 
-        stage('Run Tests') {
+        stage('Run Cypress Tests') {
             steps {
-                bat '''
-                    if exist cypress\\reports rmdir /s /q cypress\\reports
-                    mkdir cypress\\reports
-
-                    npx cypress run --browser chrome --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=true,html=true,json=true"
-                '''
+                echo 'Running Cypress Tests'
+                bat 'npx cypress run'
             }
         }
     }
 
     post {
         always {
-            archiveArtifacts artifacts: 'cypress/reports/**/*',
+            archiveArtifacts artifacts: 'cypress/reports/**',
                              allowEmptyArchive: true
         }
     }

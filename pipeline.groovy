@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -7,17 +8,20 @@ pipeline {
     }
 
     stages {
+
         stage('Verify Environment') {
             steps {
-                echo 'Verifying Env Setup'
+                echo 'Verifying Environment'
                 bat 'node -v'
                 bat 'npm -v'
                 bat 'git --version'
             }
         }
-        stage ('Checkout Code') {
+
+        stage('Checkout Code') {
             steps {
                 echo 'Checking out code from Github...'
+
                 checkout([
                     $class: 'GitSCM',
                     branches: [[name: '*/main']],
@@ -28,28 +32,48 @@ pipeline {
                 ])
             }
         }
-        stage ('Install Dependencies') {
+
+        stage('Install Dependencies') {
             steps {
-                echo 'Installing Project Dependencies'
+                echo 'Installing Dependencies'
                 bat 'npm install'
-                bat 'npm install --save-dev mochawesome'
             }
         }
-        stage ('Create Reports Directories') {
+
+        stage('Create Reports Directories') {
             steps {
                 bat '''
-                if not exist "cypress/reports/json" mkdir "cypress/reports/json"
-                if not exist "cypress/reports/html_reports" mkdir "cypress/reports/html_reports"
+                    if exist "cypress/reports" rmdir /s /q "cypress/reports"
+                    mkdir "cypress/reports"
                 '''
             }
         }
 
         stage('Run Cypress Tests') {
             steps {
-                echo 'Running Cypress tests in headless mode'
-               // bat 'npx cypress run --headless --browser chrome'
-                  bat 'npx cypress run --headless --browser chrome --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=true,html=true,json=true"'
+                echo 'Running Cypress Tests'
+
+                bat '''
+                    call npx cypress run --headless --browser chrome --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=false,html=false,json=true"
+
+                    set "CYPRESS_EXIT=%ERRORLEVEL%"
+
+                    call npx mochawesome-merge "cypress/reports/*.json" -o cypress/reports/report.json
+
+                    call npx marge cypress/reports/report.json --reportDir cypress/reports --reportFilename Rapport_Complet
+
+                    exit /b %CYPRESS_EXIT%
+                '''
             }
+        }
+    }
+
+    post {
+        always {
+            echo 'Archiving Test Reports'
+
+            archiveArtifacts artifacts: 'cypress/reports/**/*',
+                             allowEmptyArchive: true
         }
     }
 }

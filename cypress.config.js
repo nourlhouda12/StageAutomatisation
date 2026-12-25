@@ -18,17 +18,14 @@ const path = require("path");
 
 module.exports = defineConfig({
 
- 
-
+  // Mochawesome Reports
   reporter: "mochawesome",
 
   reporterOptions: {
-    reportDir: "cypress/reports/json",
-    reportFilename: "[name]",
-    overwrite: false,
-    html: false,
-    json: true,
-    timestamp: "mmddyyyy_HHMMss",
+    reportDir: "cypress/reports",
+    overwrite: true,
+    html: true,
+    json: true
   },
 
   expose: {
@@ -36,23 +33,16 @@ module.exports = defineConfig({
   },
 
   e2e: {
-
     specPattern: "cypress/E2E/features/*.feature",
-
     supportFile: "cypress/support/e2e.js",
-
     screenshotOnRunFailure: true,
-
     video: false,
-
     taskTimeout: 300000,
 
     async setupNodeEvents(on, config) {
 
-      // CUCUMBER
       await addCucumberPreprocessorPlugin(on, config);
 
-      // ESBUILD
       on(
         "file:preprocessor",
         createBundler({
@@ -60,14 +50,12 @@ module.exports = defineConfig({
         })
       );
 
-      
-
+      // Export Excel with images
       on("task", {
 
         saveExcel: async (breeds) => {
 
           const workbook = new ExcelJS.Workbook();
-
           const sheet = workbook.addWorksheet("Dog Breeds");
 
           sheet.columns = [
@@ -98,7 +86,6 @@ module.exports = defineConfig({
           for (const breed of breeds) {
 
             const row = sheet.addRow(breed);
-
             row.height = 65;
 
             if (breed.imageUrl) {
@@ -138,9 +125,7 @@ module.exports = defineConfig({
 
               } catch (error) {
 
-                console.log(
-                  "Image not available: " + breed.name
-                );
+                console.log("Image not available: " + breed.name);
 
               }
             }
@@ -157,9 +142,7 @@ module.exports = defineConfig({
             message: "Excel file created successfully",
             total: breeds.length
           };
-
         }
-
       });
 
       return config;

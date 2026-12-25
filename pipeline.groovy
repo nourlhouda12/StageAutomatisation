@@ -42,9 +42,7 @@ pipeline {
         stage('Run Cypress Tests') {
             steps {
                 echo 'Running Cypress Tests'
-                bat '''
-                    npx cypress run --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=true,html=true,json=true"
-                '''
+                bat 'npx cypress run --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=true,html=true,json=true"'
             }
         }
     }
@@ -56,4 +54,3 @@ pipeline {
         }
     }
 }
-```

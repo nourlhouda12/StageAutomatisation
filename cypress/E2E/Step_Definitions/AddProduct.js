@@ -24,7 +24,11 @@ When(`I select product options and add it to the cart`, () => {
     cy.get(ProductObjects.softwareButton2).should('be.visible').and('have.attr', 'id', 'product_attribute_16_8_8_23').check();
     cy.get(ProductObjects.softwareButton3).should('be.visible').and('have.attr', 'id', 'product_attribute_16_8_8_24').check();
     cy.get(ProductObjects.quantityInput).should('be.visible').and('have.attr', 'id', 'addtocart_16_EnteredQuantity').clear().type('1');
+    cy.intercept('POST', '**/addproducttocart/details/16/1').as('addProductToCart');
     cy.get(ProductObjects.btnAddToCart).should('be.visible').and('have.attr', 'id', 'add-to-cart-button-16').click();
+    cy.wait('@addProductToCart')
+        .its('response.statusCode')
+        .should('eq', 200);
     
 });
 

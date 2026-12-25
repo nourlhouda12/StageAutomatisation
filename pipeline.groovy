@@ -18,7 +18,7 @@ pipeline {
 
                 // Dépôt public : pas besoin de credentialsId.
                 git branch: 'main',
-                    url: 'https://github.com/Estou-maker/Stage_automatisation_G31.git'
+                    url: 'https://github.com/nourlhouda12/StageAutomatisation.git'
             }
         }
 
@@ -164,17 +164,7 @@ pipeline {
             steps {
                 script {
                     if (fileExists('cypress/reports/html_reports/index.html')) {
-
-                        publishHTML(target: [
-                            allowMissing: false,
-                            alwaysLinkToLastBuild: true,
-                            keepAll: true,
-                            reportDir: 'cypress/reports/html_reports',
-                            reportFiles: 'index.html',
-                            reportName: 'Mochawesome HTML Report'
-                        ])
-
-                        echo 'Mochawesome report published successfully!'
+                        echo 'Mochawesome HTML report is available in Jenkins artifacts.'
 
                     } else {
                         echo 'HTML report not found. Nothing to publish.'

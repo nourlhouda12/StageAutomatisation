@@ -10,29 +10,49 @@ const {
   createEsbuildPlugin,
 } = require("@badeball/cypress-cucumber-preprocessor/esbuild");
 
-// AJOUT
+// Excel
 const ExcelJS = require("exceljs");
 const sharp = require("sharp");
 const fs = require("fs");
 const path = require("path");
 
 module.exports = defineConfig({
+
+ 
+
+  reporter: "mochawesome",
+
+  reporterOptions: {
+    reportDir: "cypress/reports/json",
+    reportFilename: "[name]",
+    overwrite: false,
+    html: false,
+    json: true,
+    timestamp: "mmddyyyy_HHMMss",
+  },
+
   expose: {
     tags: process.env.TAGS || "",
   },
 
   e2e: {
+
     specPattern: "cypress/E2E/features/*.feature",
-    supportFile: false,
+
+    supportFile: "cypress/support/e2e.js",
+
     screenshotOnRunFailure: true,
+
     video: false,
-    supportFile: 'cypress/support/e2e.js',
+
     taskTimeout: 300000,
 
     async setupNodeEvents(on, config) {
 
+      // CUCUMBER
       await addCucumberPreprocessorPlugin(on, config);
 
+      // ESBUILD
       on(
         "file:preprocessor",
         createBundler({
@@ -40,7 +60,7 @@ module.exports = defineConfig({
         })
       );
 
-      // AJOUT : EXPORT EXCEL AVEC IMAGES
+      
 
       on("task", {
 

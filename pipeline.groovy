@@ -1,8 +1,9 @@
 pipeline {
     agent any
 
-    tools {
-        nodejs 'NodeJS'
+    environment {
+        NODE_HOME = 'C:\\Program Files\\nodejs'
+        PATH = "${env.PATH};${NODE_HOME}"
     }
 
     stages {
@@ -32,10 +33,18 @@ pipeline {
             }
         }
 
+        stage('Create Reports Directory') {
+            steps {
+                bat 'if not exist cypress\\reports mkdir cypress\\reports'
+            }
+        }
+
         stage('Run Cypress Tests') {
             steps {
                 echo 'Running Cypress Tests'
-                bat 'npx cypress run'
+                bat '''
+                    npx cypress run --reporter mochawesome --reporter-options "reportDir=cypress/reports,overwrite=true,html=true,json=true"
+                '''
             }
         }
     }
@@ -47,3 +56,4 @@ pipeline {
         }
     }
 }
+```
